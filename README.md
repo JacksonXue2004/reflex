@@ -150,7 +150,8 @@ reflex/
 ```
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how every diagram maps to
-code and [docs/API.md](docs/API.md) for the REST endpoints.
+code, [docs/API.md](docs/API.md) for the REST endpoints, and
+[docs/RESULTS.md](docs/RESULTS.md) for actual test output and discussion.
 
 ## Timing accuracy notes
 
